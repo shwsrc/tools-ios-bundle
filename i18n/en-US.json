@@ -489,7 +489,7 @@
 	"UNBOUND_CRASH_RELOAD": "Reload",
 	"UNBOUND_CRASH_RECOVERY": "Recovery",
 	"UNBOUND_CRASH_COPY": "Copy Diagnostics",
-	"UNBOUND_CRASH_COPIED": "Copied",
+	"UNBOUND_CRASH_COPIED": "Copied the crash details",
 	"UNBOUND_CRASH_LINK_COPIED": "Copied a link to issue #{number}",
 	"UNBOUND_CRASH_REPORT": "Report Bug",
 	"UNBOUND_LIBRARY": "Library",
@@ -692,5 +692,8 @@
 	"UNBOUND_CRASH_NOTE_SEND": "Add note",
 	"UNBOUND_CRASH_NOTE_SENT": "Note added to issue #{number}",
 	"UNBOUND_CRASH_NOTE_FAILED": "Couldn't add the note",
-	"UNBOUND_CRASH_OPEN_ISSUE": "Open issue"
+	"UNBOUND_CRASH_OPEN_ISSUE": "Open issue",
+	"UNBOUND_COMMUNITY": "Tools Community",
+	"UNBOUND_COMMUNITY_DESC": "Support, updates and chat — discord.gg/tools1",
+	"UNBOUND_QUICK_COMMUNITY": "Community"
 }

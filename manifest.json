@@ -1,7 +1,7 @@
 {
-  "revision": "c69b55c",
+  "revision": "03ee304",
   "channel": "stable",
-  "buildTime": "2026-11-28T05:39:43.566Z",
+  "buildTime": "2026-11-28T08:15:49.845Z",
   "bytecodeVersions": [
     98
   ],
@@ -11,8 +11,8 @@
   },
   "minLoaderVersion": "1.4.0",
   "sha512": {
-    "unbound.98.bundle": "22fb132321e6898503a3afce0f4f0b682bf6054287fa0ba1b9763d2862f385d136c23bdbaf6e83cc88a5376e0b549ee0718aa1c46f1c37d0eb84b0283520eb75",
-    "unbound.js": "9e1e7911e4afdaabc430bb2b3585d0b899cc2dc7e4fcd046d7304d751d0f09de7d3b7bc08ac7f7e5c3fa6ad54c9084d70de405a2c02dde0b7e570843d4f30c60"
+    "unbound.98.bundle": "0f885596468720a44e4948ef0efdd1e9c12215fc03bbb77b9f439f14338924c6cfd4f50f3ed7ba8d65ae6854b01a56627a4d9a0ea30dea7b2070a8a76814d500",
+    "unbound.js": "d684742f94bb7c6898c0dd26e4c48790fa58e42f75b44529c5ba22d0cba5e6325d6fbcb456c1c85a8b29bb658dc8d6c2cb2deeee71e6539dc7783fc63e0c4222"
   },
-  "contentHash": "cbf7ae502c8fcba43de3ea453bd83fe33c4ffd1d211b2c241e99f46575f16f5f"
+  "contentHash": "ec82fa3c033656df61bf0dfe65f3aaf386a38b3d1c0ba6b2400a01afbe09f137"
 }
