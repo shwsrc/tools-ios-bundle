@@ -1,0 +1,18 @@
+{
+  "revision": "9d04b00",
+  "channel": "stable",
+  "buildTime": "2026-11-28T04:42:22.788Z",
+  "bytecodeVersions": [
+    98
+  ],
+  "nativeBridge": {
+    "api": "1.5.0",
+    "abi": "1.0.0"
+  },
+  "minLoaderVersion": "1.4.0",
+  "sha512": {
+    "unbound.98.bundle": "bd5c41dc7f2d595edc94a7530c4b21f4ff14ac94b48b3cdbcf68ec5e0c990b440fa3c227579d65219c05b61d1242bdd0fb9ef79636c122fa96004f3091763952",
+    "unbound.js": "00f602493ead84efbea442ed47a888ba767a48217546c2d4af78fe1a88779d8d8fa1fbfa8ae2352ea1d8f253d25c1a399a07938573e87ba1d2ae7bda9f8bdfa1"
+  },
+  "contentHash": "d910c4ee399c8fc939827b45d5dadc404f8799f54e214e3e57d580369cb6e250"
+}
